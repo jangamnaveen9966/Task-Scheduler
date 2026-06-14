@@ -1,0 +1,15 @@
+# Logs
+Logs/
+*.log
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Debug files
+*.pdb
+
+# User files
+*.user
+*.suo
